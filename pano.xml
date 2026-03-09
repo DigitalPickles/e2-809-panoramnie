@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour start="node6" apprev="18043" appversion="6.1.11">
+  <panorama id="node6">
+    <input levelbias="0.400" leveltilesize="510" levelbiashidpi="1.000" levelingpitch="0" width="2500" overlap="1" leveltileurl="tiles/node6/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="0" height="2500">
+      <level preload="0" width="2500" predecode="0" height="2500"/>
+      <level preload="0" width="1250" predecode="0" height="1250"/>
+      <level preload="0" width="625" predecode="0" height="625"/>
+      <level preload="1" width="312" predecode="1" height="312"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="0" pannorth="270">
+      <start pan="0" fov="80" tilt="0" projection="4"/>
+      <flyin pan="0" fov="170" tilt="-90" projection="9"/>
+      <min pan="0" fov="40" tilt="-90"/>
+      <max fovstereographic="60" pan="360" fov="80" scaletofit="1" tilt="90" fovfisheye="360"/>
+    </view>
+    <userdata tags="Program Files" nodeid="node6" datetime="01.12.2023 11:19" latitude="" heading="270" longitude="" customnodeid="" info="" description="" source="" comment="" author="" copyright="" title="Прихожая">
+      <mapcoords y="-0.755997" mapid="FloorPlan01" x_floorplan_percent="74.5011" y_floorplan_percent="62.7708" x="1.26892"/>
+    </userdata>
+    <hotspots width="180" wordwrap="1" height="20">
+      <label textcolor="0x000000" textalpha="1" width="180" background="1" backgroundalpha="1" backgroundcolor="0xffffff" border="1" borderradius="1" wordwrap="1" enabled="1" bordercolor="0x000000" borderalpha="1" height="20"/>
+      <polystyle mode="0" handcursor="1" backgroundalpha="0.25098" backgroundcolor="0x0000ff" bordercolor="0x0000ff" borderalpha="1"/>
+      <hotspot pan="-19.88" use3D="0" fov="10" id="Гостиная" customimageheight="50" tilt="-20.02" description="" url="{node3}" distance3D="285.751" customimage="media/_Marker_06.png" skinid="Гостиная" target="$fwd" customimagewidth="50" title="Гостиная"/>
+      <hotspot pan="0.520012" use3D="0" fov="10" id="Спальня" customimageheight="50" tilt="-22.11" description="" url="{node4}" distance3D="285.751" customimage="media/_Marker_06.png" skinid="Спальня" target="$fwd" customimagewidth="50" title="Спальня"/>
+      <hotspot pan="403.099" id="Ванная" tilt="3.87" description="" url="{node5}" skinid="Ванная" target="$fwd" title="Ванная"/>
+      <hotspot pan="325.454" id="Кухня" tilt="-39.82" description="" url="{node7}" skinid="Кухня" target="$fwd" title="Кухня"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" zoomoutpause="1" zoomspeed="2" zoomfov="20" zoomafteroutfov="20" blendcolor="0x000000" softedge="0" zoomout="0" blendtime="1" enabled="1" type="crossdissolve" zoomafterinfov="90"/>
+    <animation animsequence="Animation01" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control sensitivity="8" lockedmouse="0" invertwheel="0" simulatemass="1" lockedwheel="0" dblclickfullscreen="0" lockedkeyboard="0" contextfullscreen="1" rubberband="0" speedwheel="1" invertcontrol="1" contextprojections="0" hideabout="0" lockedkeyboardzoom="0"/>
+  </panorama>
+  <panorama id="node7">
+    <input levelbias="0.400" leveltilesize="510" levelbiashidpi="1.000" levelingpitch="0" width="2500" overlap="1" leveltileurl="tiles/node7/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="0" height="2500">
+      <level preload="0" width="2500" predecode="0" height="2500"/>
+      <level preload="0" width="1250" predecode="0" height="1250"/>
+      <level preload="0" width="625" predecode="0" height="625"/>
+      <level preload="1" width="312" predecode="1" height="312"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start pan="0" fov="80" tilt="0" projection="4"/>
+      <flyin pan="0" fov="170" tilt="-90" projection="9"/>
+      <min pan="0" fov="40" tilt="-90"/>
+      <max fovstereographic="60" pan="360" fov="80" scaletofit="1" tilt="90" fovfisheye="360"/>
+    </view>
+    <userdata tags="Program Files" nodeid="node7" datetime="01.12.2023 11:13" latitude="" heading="0" longitude="" customnodeid="" info="" description="" source="" comment="" author="" copyright="" title="Кухня">
+      <mapcoords y="-0.593605" mapid="FloorPlan01" x_floorplan_percent="62.1246" y_floorplan_percent="49.2873" x="1.05812"/>
+    </userdata>
+    <hotspots width="180" wordwrap="1" height="20">
+      <label textcolor="0x000000" textalpha="1" width="180" background="1" backgroundalpha="1" backgroundcolor="0xffffff" border="1" borderradius="1" wordwrap="1" enabled="1" bordercolor="0x000000" borderalpha="1" height="20"/>
+      <polystyle mode="0" handcursor="1" backgroundalpha="0.25098" backgroundcolor="0x0000ff" bordercolor="0x0000ff" borderalpha="1"/>
+      <hotspot pan="195.75" use3D="0" fov="10" id="Ванная" customimageheight="50" tilt="1.2" description="" url="{node5}" distance3D="285.751" customimage="media/_Marker_06.png" skinid="Ванная" target="$fwd" customimagewidth="50" title="Ванная"/>
+      <hotspot pan="-146.376" id="Прихожая" tilt="-36.94" description="" url="{node6}" skinid="Прихожая" target="$fwd" title="Прихожая"/>
+      <hotspot pan="88.3354" id="Гостиная" tilt="-27.32" description="" url="{node3}" skinid="Гостиная" target="$fwd" title="Гостиная"/>
+      <hotspot pan="151.924" id="Спальня" tilt="-39.21" description="" url="{node4}" skinid="Спальня" target="$fwd" title="Спальня"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" zoomoutpause="1" zoomspeed="2" zoomfov="20" zoomafteroutfov="20" blendcolor="0x000000" softedge="0" zoomout="0" blendtime="1" enabled="1" type="crossdissolve" zoomafterinfov="90"/>
+    <animation animsequence="Animation01" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control sensitivity="8" lockedmouse="0" invertwheel="0" simulatemass="1" lockedwheel="0" dblclickfullscreen="0" lockedkeyboard="0" contextfullscreen="1" rubberband="0" speedwheel="1" invertcontrol="1" contextprojections="0" hideabout="0" lockedkeyboardzoom="0"/>
+  </panorama>
+  <panorama id="node3">
+    <input levelbias="0.400" leveltilesize="510" levelbiashidpi="1.000" levelingpitch="0" width="2500" overlap="1" leveltileurl="tiles/node3/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="0" height="2500">
+      <level preload="0" width="2500" predecode="0" height="2500"/>
+      <level preload="0" width="1250" predecode="0" height="1250"/>
+      <level preload="0" width="625" predecode="0" height="625"/>
+      <level preload="1" width="312" predecode="1" height="312"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="0" pannorth="-180">
+      <start pan="90" fov="80" tilt="0" projection="4"/>
+      <flyin pan="0" fov="170" tilt="-90" projection="9"/>
+      <min pan="0" fov="40" tilt="-90"/>
+      <max fovstereographic="60" pan="360" fov="80" scaletofit="1" tilt="90" fovfisheye="360"/>
+    </view>
+    <userdata tags="Program Files" nodeid="node3" datetime="" latitude="" heading="-180" longitude="" customnodeid="" info="" description="" source="" comment="" author="" copyright="" title="Гостиная">
+      <mapcoords y="-0.492668" mapid="FloorPlan01" x_floorplan_percent="31.1832" y_floorplan_percent="40.9065" x="0.53112"/>
+    </userdata>
+    <hotspots width="180" wordwrap="1" height="20">
+      <label textcolor="0x000000" textalpha="1" width="180" background="1" backgroundalpha="1" backgroundcolor="0xffffff" border="1" borderradius="1" wordwrap="1" enabled="1" bordercolor="0x000000" borderalpha="1" height="20"/>
+      <polystyle mode="0" handcursor="1" backgroundalpha="0.25098" backgroundcolor="0x0000ff" bordercolor="0x0000ff" borderalpha="1"/>
+      <hotspot pan="9.69" use3D="0" fov="10" id="Спальня" customimageheight="50" tilt="0.12" description="" url="{node4}" distance3D="285.751" customimage="media/_Marker_06.png" skinid="Спальня" target="$fwd" customimagewidth="50" title="Спальня"/>
+      <hotspot pan="51.5" use3D="0" fov="10" id="Ванная" customimageheight="50" tilt="0.12" description="" url="{node5}" distance3D="285.751" customimage="media/_Marker_06.png" skinid="Ванная" target="$fwd" customimagewidth="50" title="Ванная"/>
+      <hotspot pan="68.5" use3D="0" fov="10" id="Прихожая" customimageheight="50" tilt="-4.06" description="" url="{node6}" distance3D="285.751" customimage="media/_Marker_06.png" skinid="Прихожая" target="$fwd" customimagewidth="50" title="Прихожая"/>
+      <hotspot pan="-279.975" id="Кухня" tilt="-28.52" description="" url="{node7}" skinid="Кухня" target="$fwd" title="Кухня"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" zoomoutpause="1" zoomspeed="2" zoomfov="20" zoomafteroutfov="20" blendcolor="0x000000" softedge="0" zoomout="0" blendtime="1" enabled="1" type="crossdissolve" zoomafterinfov="90"/>
+    <animation animsequence="Animation01" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control sensitivity="8" lockedmouse="0" invertwheel="0" simulatemass="1" lockedwheel="0" dblclickfullscreen="0" lockedkeyboard="0" contextfullscreen="1" rubberband="0" speedwheel="1" invertcontrol="1" contextprojections="0" hideabout="0" lockedkeyboardzoom="0"/>
+  </panorama>
+  <panorama id="node4">
+    <input levelbias="0.400" leveltilesize="510" levelbiashidpi="1.000" levelingpitch="0" width="2500" overlap="1" leveltileurl="tiles/node4/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="0" height="2500">
+      <level preload="0" width="2500" predecode="0" height="2500"/>
+      <level preload="0" width="1250" predecode="0" height="1250"/>
+      <level preload="0" width="625" predecode="0" height="625"/>
+      <level preload="1" width="312" predecode="1" height="312"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="0" pannorth="-180">
+      <start pan="0" fov="80" tilt="0" projection="4"/>
+      <flyin pan="0" fov="170" tilt="-90" projection="9"/>
+      <min pan="0" fov="40" tilt="-90"/>
+      <max fovstereographic="60" pan="360" fov="80" scaletofit="1" tilt="90" fovfisheye="360"/>
+    </view>
+    <userdata tags="Program Files" nodeid="node4" datetime="" latitude="" heading="-180" longitude="" customnodeid="" info="" description="" source="" comment="" author="" copyright="" title="Спальня">
+      <mapcoords y="-0.736084" mapid="FloorPlan01" x_floorplan_percent="32.7757" y_floorplan_percent="61.1174" x="0.558243"/>
+    </userdata>
+    <hotspots width="180" wordwrap="1" height="20">
+      <label textcolor="0x000000" textalpha="1" width="180" background="1" backgroundalpha="1" backgroundcolor="0xffffff" border="1" borderradius="1" wordwrap="1" enabled="1" bordercolor="0x000000" borderalpha="1" height="20"/>
+      <polystyle mode="0" handcursor="1" backgroundalpha="0.25098" backgroundcolor="0x0000ff" bordercolor="0x0000ff" borderalpha="1"/>
+      <hotspot pan="-170.22" use3D="0" fov="10" id="Гостиная" customimageheight="50" tilt="-0.42" description="" url="{node3}" distance3D="285.751" customimage="media/_Marker_06.png" skinid="Гостиная" target="$fwd" customimagewidth="50" title="Гостиная"/>
+      <hotspot pan="91.87" use3D="0" fov="10" id="Прихожая" customimageheight="50" tilt="-21.75" description="" url="{node6}" distance3D="285.751" customimage="media/_Marker_06.png" skinid="Прихожая" target="$fwd" customimagewidth="50" title="Прихожая"/>
+      <hotspot pan="-277.951" id="Ванная" tilt="-0.13" description="" url="{node5}" skinid="Ванная" target="$fwd" title="Ванная"/>
+      <hotspot pan="-257.706" id="Прихожая" tilt="-24.86" description="" url="{node7}" skinid="Кухня" target="$fwd" title="Кухня"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" zoomoutpause="1" zoomspeed="2" zoomfov="20" zoomafteroutfov="20" blendcolor="0x000000" softedge="0" zoomout="0" blendtime="1" enabled="1" type="crossdissolve" zoomafterinfov="90"/>
+    <animation animsequence="Animation01" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control sensitivity="8" lockedmouse="0" invertwheel="0" simulatemass="1" lockedwheel="0" dblclickfullscreen="0" lockedkeyboard="0" contextfullscreen="1" rubberband="0" speedwheel="1" invertcontrol="1" contextprojections="0" hideabout="0" lockedkeyboardzoom="0"/>
+  </panorama>
+  <panorama id="node5">
+    <input levelbias="0.400" leveltilesize="510" levelbiashidpi="1.000" levelingpitch="0" width="2500" overlap="1" leveltileurl="tiles/node5/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="0" height="2500">
+      <level preload="0" width="2500" predecode="0" height="2500"/>
+      <level preload="0" width="1250" predecode="0" height="1250"/>
+      <level preload="0" width="625" predecode="0" height="625"/>
+      <level preload="1" width="312" predecode="1" height="312"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="0" pannorth="-180">
+      <start pan="0" fov="80" tilt="0" projection="4"/>
+      <flyin pan="0" fov="170" tilt="-90" projection="9"/>
+      <min pan="0" fov="40" tilt="-90"/>
+      <max fovstereographic="60" pan="360" fov="80" scaletofit="1" tilt="90" fovfisheye="360"/>
+    </view>
+    <userdata tags="Program Files" nodeid="node5" datetime="" latitude="" heading="-180" longitude="" customnodeid="" info="" description="" source="" comment="" author="" copyright="" title="Ванная">
+      <mapcoords y="-0.931091" mapid="FloorPlan01" x_floorplan_percent="66.539" y_floorplan_percent="77.309" x="1.13331"/>
+    </userdata>
+    <hotspots width="180" wordwrap="1" height="20">
+      <label textcolor="0x000000" textalpha="1" width="180" background="1" backgroundalpha="1" backgroundcolor="0xffffff" border="1" borderradius="1" wordwrap="1" enabled="1" bordercolor="0x000000" borderalpha="1" height="20"/>
+      <polystyle mode="0" handcursor="1" backgroundalpha="0.25098" backgroundcolor="0x0000ff" bordercolor="0x0000ff" borderalpha="1"/>
+      <hotspot pan="-170.081" id="Прихожая" tilt="0.73" description="" url="{node6}" skinid="Прихожая" target="$fwd" title="Прихожая"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" zoomoutpause="1" zoomspeed="2" zoomfov="20" zoomafteroutfov="20" blendcolor="0x000000" softedge="0" zoomout="0" blendtime="1" enabled="1" type="crossdissolve" zoomafterinfov="90"/>
+    <animation animsequence="Animation01" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control sensitivity="8" lockedmouse="0" invertwheel="0" simulatemass="1" lockedwheel="0" dblclickfullscreen="0" lockedkeyboard="0" contextfullscreen="1" rubberband="0" speedwheel="1" invertcontrol="1" contextprojections="0" hideabout="0" lockedkeyboardzoom="0"/>
+  </panorama>
+  <masternode>
+    <userdata tags="" nodeid="master" datetime="" latitude="" heading="0" longitude="" customnodeid="" info="" description="" source="" comment="" author="" copyright="" title=""/>
+  </masternode>
+  <map tileformat="jpg" id="FloorPlan01" bgcolor="rgba(255, 255, 255, 1)" width="4961" floorplannorth="0" type="file" zoomlevels="1" transparent="0" title="" height="3508"/>
+</tour>
